@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energia em Movimento</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="icon" href="energiatrabalho.svg">
+    <script defer src="app.js"></script>
+</head>
+<body>
+    <header>
+        <img class="logo" src="energiatrabalho.svg" width="200px" height="180px">
+    </header>
+
+<!--DISTANCIA-->
+    <section>
+        <br>
+        <div class="distancia">
+            <input type="number" name="text" class="input" id="num1" placeholder="Voltas" />
+            <br><br>
+            <button class="calcular" onclick="calcular()">Calcular</button>
+
+            <p class="resultado">Distância: <span id="resultado">0</span></p>
+            <br>
+        </div>
+    </section>
+
+<!--TRABALHO-->
+    <section>
+        <br>
+        <div class="distancia">
+            <input type="number" name="text" class="input" id="num2" placeholder="Distância" />
+            <br><br>
+            <button class="calcular" onclick="calcular2()">Calcular</button>
+
+            <p class="resultado">Trabalho: <span id="resultado2">0</span></p>
+            <br>
+        </div>
+    </section>
+
+<!--POTENCIA-->
+    <section>
+        <br>
+        <div class="distancia">
+            <input type="number" name="text" class="input" id="num3" placeholder="Trabalho" />
+            <br>
+            <input type="number" name="text" class="input" id="num4" placeholder="Delta T" />
+            <br><br>
+            <button class="calcular" onclick="calcular3()">Calcular</button>
+
+            <p class="resultado">Potência: <span id="resultado3">0</span></p>
+            <br>
+        </div>
+    </section>
+
+    <div>
+        <p class="texto">Um grupo de estudantes da escola SESI SENAI desenvolveu um projeto inovador para demonstrar, na prática, conceitos de física aplicados ao uso da bicicleta. Através de experimentos e simulações, eles exploraram temas como força, equilíbrio, atrito e energia, mostrando como a ciência está presente em cada pedalada.</p>
+    </div>
+
+    <div class="foto">
+        <img class="foto2" src="grupo.jpg" width="300px">
+    </div>
+    
+    <footer>
+        <p class="texto-footer">© 2025 Sesi Senai — Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>
